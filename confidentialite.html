@@ -47,6 +47,7 @@
     <li><strong>OpenFreeMap</strong> (fond de carte) reçoit les morceaux de carte demandés, donc la zone que tu regardes.</li>
     <li><strong>Photon</strong>, de komoot (Allemagne), reçoit le texte que tu cherches, les lieux repérés dans une légende et la position d’un lieu dont l’appli cherche l’adresse. Pour classer les résultats, l’appli envoie aussi le centre de la carte ou ta position, <strong>arrondis à environ 1 km</strong>.</li>
     <li><strong>Overpass</strong> (OpenStreetMap), seulement hors de l’Île-de-France, reçoit la position d’une adresse enregistrée pour trouver la station la plus proche. En Île-de-France, la liste des gares est dans l’appli : rien n’est envoyé.</li>
+    <li><strong>Nominatim</strong> (Fondation OpenStreetMap, Royaume-Uni) reçoit le nom d’un lieu enregistré et une zone d’environ 500 m autour de lui quand tu ouvres sa fiche, pour trouver ses horaires, son téléphone et son site. La réponse est gardée 30 jours, puis revue à l’ouverture suivante. « Chercher sur le web » ouvre DuckDuckGo avec le nom et l’adresse du lieu, seulement si tu le touches.</li>
     <li><strong>images.mapstr.com</strong> livre les photos reprises de Mapstr quand tu les affiches.</li>
     <li><strong>GoatCounter</strong> (Martin Tournoij, Irlande ; serveurs en Europe), compteur de visites : à l’ouverture de l’appli et de chaque onglet, le téléphone demande une image invisible avec le nom de l’écran (« carte », « fiche »…), jamais le nom ni l’adresse d’un lieu. GoatCounter en tire des totaux (écrans, pays, navigateur, taille d’écran, langue, appli installée ou non), ne garde ni ton adresse internet ni cookie, et n’écrit rien sur le téléphone. Base : l’intérêt légitime du studio à savoir si l’appli sert. Tu peux t’y opposer en décochant « Compter mes visites » dans les Réglages.</li>
     <li><strong>GitHub Pages</strong> (GitHub, Inc., États-Unis), l’hébergeur, fournit l’appli et peut tenir des journaux techniques de connexion, comme tout hébergeur. GitHub adhère au cadre de protection des données UE–États-Unis.</li>
@@ -54,7 +55,7 @@
   <p>Comme tout site, ces services voient l’adresse internet de ton appareil et appliquent leurs propres règles. Le studio n’a pas accès à leurs journaux.</p>
 
   <h2>5. Ta position</h2>
-  <p>L’appli ne demande ta position que si tu touches « Autour de moi ». Le téléphone te demande ton accord, que tu peux retirer dans ses réglages. La position sert à centrer la carte et à trier par distance ; elle n’est envoyée qu’arrondie (point 4) et n’est jamais transmise au studio.</p>
+  <p>L’appli ne demande ta position que si tu touches « Autour de moi » ou « Surprends-moi ». Le téléphone te demande ton accord, que tu peux retirer dans ses réglages. La position sert à centrer la carte, à trier par distance et à tirer un lieu près de toi ; elle n’est envoyée qu’arrondie (point 4) et n’est jamais transmise au studio.</p>
 
   <h2>6. Courriels et dons</h2>
   <p>Si tu écris au studio, ton adresse et ton message sont gardés dans sa messagerie (Gmail, Google) le temps de te répondre, puis au plus trois ans. Si tu fais un don sur Ko-fi, Ko-fi traite le paiement et peut transmettre au studio ton nom et ton adresse électronique ; le studio les garde le temps exigé par la loi pour ses comptes. Le don n’achète aucun avantage.</p>
@@ -62,7 +63,7 @@
   <h2>7. Pourquoi, et sur quelle base</h2>
   <ul>
     <li><strong>Tes adresses, notes, avis et photos</strong>, gardés dans ton téléphone : pour faire marcher l’appli que tu utilises. Le studio n’y a pas accès ; il ne les traite pas.</li>
-    <li><strong>Recherche de lieux, fond de carte, stations</strong> (point 4) : pour afficher ce que tu demandes. Base : l’intérêt légitime à te montrer la carte et les résultats que tu cherches.</li>
+    <li><strong>Recherche de lieux, fond de carte, stations, horaires</strong> (point 4) : pour afficher ce que tu demandes. Base : l’intérêt légitime à te montrer la carte et les résultats que tu cherches.</li>
     <li><strong>Ta position</strong> (point 5) : seulement avec ton accord, donné au téléphone et retirable à tout moment.</li>
     <li><strong>Compteur de visites</strong> (point 4) : savoir si l’appli sert et quels écrans sont utiles. Base : l’intérêt légitime du studio ; tu peux t’y opposer en décochant « Compter mes visites ».</li>
     <li><strong>Courriels et dons</strong> (point 6) : te répondre et tenir les comptes. Base : ta demande, et l’obligation légale de garder les justificatifs.</li>
@@ -70,9 +71,9 @@
 
   <h2>8. Durée de conservation</h2>
   <ul>
-    <li>Ce qui est dans ton téléphone y reste jusqu’à ce que tu l’effaces (Réglages, « Tout effacer », ou en effaçant les données du site). La station la plus proche d’une adresse est gardée avec elle.</li>
+    <li>Ce qui est dans ton téléphone y reste jusqu’à ce que tu l’effaces (Réglages, « Tout effacer », ou en effaçant les données du site). La station la plus proche d’une adresse, ses horaires, son téléphone et son site sont gardés avec elle.</li>
     <li>Le studio ne garde que les totaux anonymes du compteur de visites, tant que le compte GoatCounter existe, et les courriels et justificatifs de dons pour les durées du point 6.</li>
-    <li>Les services extérieurs (OpenFreeMap, Photon, Overpass, GoatCounter, GitHub) gardent leurs journaux techniques selon leurs propres règles ; le studio n’y a pas accès.</li>
+    <li>Les services extérieurs (OpenFreeMap, Photon, Overpass, Nominatim, GoatCounter, GitHub) gardent leurs journaux techniques selon leurs propres règles ; le studio n’y a pas accès.</li>
   </ul>
 
   <h2>9. Tes droits</h2>
@@ -86,11 +87,11 @@
   <p class="muted">Updated December 23, 2026.</p>
   <p><strong>In short.</strong> La Nappe keeps your places, scores, reviews and photos <strong>on your phone</strong>. No account, no ads, no cookies, no notifications. The studio never receives your places, only what you send it yourself by email or with a donation. An anonymous visit counter (GoatCounter, Ireland) counts which screens are opened, never which places; untick “Count my visits” in Settings to stop it. The app is hosted by GitHub Pages (GitHub, Inc., United States).</p>
   <p><strong>Controller.</strong> Jimmy Darly, a private individual publishing as “Studio Nébulis” (a trade name, not a company). Contact: <a href="mailto:studio.nebulis@gmail.com">studio.nebulis@gmail.com</a>.</p>
-  <p><strong>Outside services.</strong> OpenFreeMap (map tiles: the area you view); Photon by komoot, Germany (your searches, places found in a pasted caption, the position of a place being looked up, and the map centre or your location <strong>rounded to about 1 km</strong>); Overpass / OpenStreetMap, outside the Paris region only (the position of a saved place, to find its nearest station); images.mapstr.com (photos brought from Mapstr). They see your device’s IP address and follow their own rules.</p>
+  <p><strong>Outside services.</strong> OpenFreeMap (map tiles: the area you view); Photon by komoot, Germany (your searches, places found in a pasted caption, the position of a place being looked up, and the map centre or your location <strong>rounded to about 1 km</strong>); Overpass / OpenStreetMap, outside the Paris region only (the position of a saved place, to find its nearest station); Nominatim, OpenStreetMap Foundation, UK (the name of a saved place and an area of about 500 m around it when you open it, to find its opening hours, phone and website, kept 30 days); images.mapstr.com (photos brought from Mapstr). They see your device’s IP address and follow their own rules.</p>
   <p><strong>Sharing with friends.</strong> When you send a place, a list or a suggestion for tonight, the places (name, address, position, type, budget, tags, list name) are written in the link itself. Your score and review are included only if you tick the box; photos and visits never are. That part of the link is sent neither to the studio nor to the host. Anyone who has the link can read it, the messaging app you choose carries it under its own rules, and a sent link cannot be taken back.</p>
-  <p><strong>Location.</strong> Asked only when you tap “Near me”, with your phone’s permission. Never sent to the studio.</p>
+  <p><strong>Location.</strong> Asked only when you tap “Near me” or “Surprise me”, with your phone’s permission. Never sent to the studio.</p>
   <p><strong>Email and donations.</strong> Emails are kept in the studio’s mailbox (Gmail) to answer you, then at most three years. Ko-fi handles donations and may pass your name and email to the studio, kept as long as the law requires.</p>
-  <p><strong>Why, and on what basis.</strong> Data on your phone: to run the app you use (the studio has no access). Search, map and stations: legitimate interest in showing what you ask for. Location: your consent, given to the phone. Visit counter: the studio’s legitimate interest, you can object in Settings. Emails and donations: your request and the legal duty to keep records.</p>
+  <p><strong>Why, and on what basis.</strong> Data on your phone: to run the app you use (the studio has no access). Search, map, stations and opening hours: legitimate interest in showing what you ask for. Location: your consent, given to the phone. Visit counter: the studio’s legitimate interest, you can object in Settings. Emails and donations: your request and the legal duty to keep records.</p>
   <p><strong>Retention.</strong> Data on your phone stays until you erase it. The studio keeps only anonymous counter totals while the GoatCounter account exists, plus emails and donation records as above. Outside services keep their own technical logs.</p>
   <p><strong>Changes.</strong> This policy will change with the app, especially if online accounts are ever offered. The date at the top shows the version in force; important changes will be announced in the app.</p>
   <p><strong>Your rights.</strong> Access, correction or deletion at the address above; complaints to the CNIL (cnil.fr). Data on your phone is yours alone.</p>
